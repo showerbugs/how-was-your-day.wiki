@@ -1,4 +1,4 @@
-## Backend
+# Backend
 
 Backend의 기본적인 사용 기술은 다음과 같습니다.
 
@@ -7,7 +7,7 @@ Backend의 기본적인 사용 기술은 다음과 같습니다.
 - SQLAlchemy (+ Alembic)
 - PostgreSQL
 
-### Python
+## Python
 
 다음을 참고하여 Python 개발을 위한 기본적인 환경을 설정한다.
 
@@ -31,7 +31,7 @@ pyenv activate how-was-your-day
 pip instal -r requirements.txt
 ```
 
-### Flask
+## Flask
 
 Flask app 실행하기 위해서는 아래 과정을 통해 main 파일을 지정해야 한다.
 
