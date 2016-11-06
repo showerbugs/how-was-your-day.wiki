@@ -43,3 +43,28 @@ Flask 프로젝트를 실행 방법
 ```sh
 flask run
 ```
+
+# Frontend
+
+## nvm 설치
+```sh
+$ curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.32.1/install.sh | bash
+```
+
+```sh
+export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh" # This loads nvm
+```
+
+설치 후
+```
+nvm install (자동으로 노드 최신 안정화 버전 설치 current: 6.9.1)
+```
+
+## 개발환경 세팅
+```sh
+cd client && npm install
+npm start
+```
+
+후에 localhost:8080으로 접속
