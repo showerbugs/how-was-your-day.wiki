@@ -44,6 +44,10 @@ Flask 프로젝트를 실행 방법
 flask run
 ```
 
+```
+postgres -D /usr/local/var/postgres
+```
+
 # Frontend
 
 ## nvm 설치
