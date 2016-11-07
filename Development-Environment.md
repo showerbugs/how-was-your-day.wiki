@@ -33,18 +33,30 @@ pip instal -r requirements.txt
 
 ## Flask
 
-Flask app 실행하기 위해서는 아래 과정을 통해 main 파일을 지정해야 한다.
+Flask를 실행하기 위해서는 아래 과정을 통해 Flask 인스턴스를 생성한 모듈을 지정해야 한다.
 
 ```sh
 export FLASK_APP=wsgi.py
 ```
 
-Flask 프로젝트를 실행 방법
+Flask App 실행
+
 ```sh
 flask run
 ```
 
-```
+## SQLAlchemy, Alembic
+
+다음 링크를 참조하여 SQLAlchemy와 Alembic의 개발 환경을 설정하고 간단한 사용법을 익힐 수 있다.
+
+[SQLAlchemy Quickstart](https://github.com/qodot/wiki/wiki/Python-SQLAlchemy-Quickstart)
+[Alembic Quickstart](https://github.com/qodot/wiki/wiki/Python-Alembic-Quickstart)
+
+## PostgreSQL
+
+PostgreSQL의 데몬을 실행시키려면 다음과 같이 입력한다. (OS X 기준)
+
+```sh
 postgres -D /usr/local/var/postgres
 ```
 
