@@ -49,8 +49,8 @@ flask run
 
 다음 링크를 참조하여 SQLAlchemy와 Alembic의 개발 환경을 설정하고 간단한 사용법을 익힐 수 있다.
 
-[SQLAlchemy Quickstart](https://github.com/qodot/wiki/wiki/Python-SQLAlchemy-Quickstart)
-[Alembic Quickstart](https://github.com/qodot/wiki/wiki/Python-Alembic-Quickstart)
+- [SQLAlchemy Quickstart](https://github.com/qodot/wiki/wiki/Python-SQLAlchemy-Quickstart)
+- [Alembic Quickstart](https://github.com/qodot/wiki/wiki/Python-Alembic-Quickstart)
 
 ## PostgreSQL
 
