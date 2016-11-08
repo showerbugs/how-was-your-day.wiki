@@ -1,6 +1,6 @@
 # Backend
 
-Backend의 기본적인 사용 기술은 다음과 같습니다.
+Backend의 기본적인 사용 기술은 다음과 같다.
 
 - Python3
 - Flask
@@ -11,7 +11,7 @@ Backend의 기본적인 사용 기술은 다음과 같습니다.
 
 다음을 참고하여 Python 개발을 위한 기본적인 환경을 설정한다.
 
-[Python 환경 설정](https://github.com/qodot/wiki/wiki/Python-Pyenv-Virtualenv-Autoenv)
+- [Pyenv, Virtualenv, Autoenv](https://github.com/qodot/wiki/wiki/Python-Pyenv-Virtualenv-Autoenv)
 
 그리고 프로젝트를 위한 가상환경을 생성한다.
 
