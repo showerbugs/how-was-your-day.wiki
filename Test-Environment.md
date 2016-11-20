@@ -2,9 +2,16 @@
 how-was-your-day의 테스트 환경에 대한 문서이다.
 
 ## 실행 방법
+
+`how-was-your-day` directory에서 아래 명령어를 입력한다.
+
 ```sh
-python testrunner.py
-# testdir 옵션의 default는 ./tests이며 다른 디렉토리의 testcase를 구동할 경우에는 아래와 같이 옵션을 주어 변경한다.
-python testrunner.py --testdir <specific_directory>
+$ py.test
+```
+
+특정 test 파일만 테스트 할 경우에는 해당 파일을 지정한다.
+
+```sh
+$ py.test test_functional.py
 ```
 
