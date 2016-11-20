@@ -1,4 +1,4 @@
-# GET /teams
+## GET /teams
 ```
 {
 
@@ -6,7 +6,7 @@
 ```
 
 
-# GET /teams/{teamId}
+## GET /teams/{teamId}
 ```
 {
    id: 
@@ -14,26 +14,31 @@
 }
 ```
 
-# POST /teams
+## POST /teams
 
-# PUT /teams/{teamId}
+## PUT /teams/{teamId}
 
-# DELETE /teams/{teamId}
+## DELETE /teams/{teamId}
 
-# GET /teams/{teamId}/stories
+## GET /teams/{teamId}/stories
 
-# GET /teams/{teamId}/stories/{storyId}
+## GET /teams/{teamId}/stories/{storyId}
 
-# POST /teams/{teamId}/stories
+## POST /teams/{teamId}/stories
 
-# PUT /teams/{teamId}/stories/{storyId}
+## PUT /teams/{teamId}/stories/{storyId}
 
-# DELETE /teams/{teamId}/stories/{storyId}
+## DELETE /teams/{teamId}/stories/{storyId}
 
-# GET /teams/{teamId}/users
+## GET /teams/{teamId}/users
 
-# POST /teams/{teamId}/users
+## POST /teams/{teamId}/users
 
-# DELETE /teams/{teamId}/users
+## DELETE /teams/{teamId}/users
 
-# DELETE /users/{userId}
+# USERS
+
+## GET /users/{userId}
+## POST /users/
+## PUT /users/{userId}
+## DELETE /users/{userId}
