@@ -11,7 +11,7 @@ Backend의 기본적인 사용 기술은 다음과 같다.
 
 다음을 참고하여 Python 개발을 위한 기본적인 환경을 설정한다.
 
-- [Pyenv, Virtualenv, Autoenv](https://github.com/qodot/wiki/wiki/Python-Pyenv-Virtualenv-Autoenv)
+- [Pyenv, Virtualenv, Autoenv로 Python 환경 설정하기](https://qodot.github.io/Pyenv-Virtualenv-Autoenv%EB%A1%9C-Python-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0.html)
 
 그리고 프로젝트를 위한 가상환경을 생성한다.
 
@@ -49,8 +49,8 @@ flask run
 
 다음 링크를 참조하여 SQLAlchemy와 Alembic의 개발 환경을 설정하고 간단한 사용법을 익힐 수 있다.
 
-- [SQLAlchemy Quickstart](https://github.com/qodot/wiki/wiki/Python-SQLAlchemy-Quickstart)
-- [Alembic Quickstart](https://github.com/qodot/wiki/wiki/Python-Alembic-Quickstart)
+- [SQLAlchemy Quickstart](https://qodot.github.io/SQLAlchemy-Quickstart.html)
+- [Alembic Quickstart](https://qodot.github.io/Alembic-Quickstart.html)
 
 ## PostgreSQL
 
