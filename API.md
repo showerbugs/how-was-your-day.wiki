@@ -115,7 +115,7 @@ hasStatisticCount: true
 
 ## POST /teams/{teamId}/stories
 
-### RequestParameter
+### Request
 ```
 [{
     content: "오늘 하루는 정말 즐거운 협업이었습니다. TDD의 위대함을 느낄 수 있었죠"
@@ -171,7 +171,7 @@ hasStatisticCount: true
 ```
 
 ## POST /team/{teamId}/users
-### RequestParameter
+### Request
 ```
 [{
     userEmails: wefwe@wef.wef
@@ -190,7 +190,7 @@ hasStatisticCount: true
 ```
 
 ## PUT /team/{teamId}/users/{userId}
-### RequestParameter
+### Request
 ```
 [{
     userEmails: wefwe@wef.wef
@@ -213,9 +213,7 @@ hasStatisticCount: true
 ### RequestParameter
 userId: long or 'me'
 ```
-{
-    teamId: teamId
-}
+teamId: teamId
 ```
 ### Response
 ```json:raw
