@@ -98,11 +98,11 @@ hasStatisticCount: true
             content: "오늘 하루는 정말 즐거운 협업이었습니다. TDD의 위대함을 느낄 수 있었죠",
             createdAt: "2017-01-01 HH:mm:ss",
             updatedAt: "2017-01-01 HH:mm:ss",
-            users [{
+            user: {
                 id: "123213123123",
                 thumnailImageUrl: "https://gravatar.com/awefawef",
                 name: "호우",    
-            }]
+            }
         }],
         count: 50,
         statisticCount: {
