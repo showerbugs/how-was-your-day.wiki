@@ -14,8 +14,8 @@
             name: "shower bugs",
             description: "For developer" ,
             thumnailImageUrl: "https://avatars1.githubusercontent.com/u/23075082?v=3&s=200",
-            users: [],
-            owner: {},
+            userIds: [1,2,3],
+            ownerId: 1,
             createdAt: "2017-01-01 HH:mm:ss",
             updatedAt: "2017-01-01 HH:mm:ss"
         },
@@ -99,7 +99,7 @@ hasStatisticCount: true
             createdAt: "2017-01-01 HH:mm:ss",
             updatedAt: "2017-01-01 HH:mm:ss",
             users [{
-                 id: "123213123123",
+                id: "123213123123",
                 thumnailImageUrl: "https://gravatar.com/awefawef",
                 name: "호우",    
             }]
