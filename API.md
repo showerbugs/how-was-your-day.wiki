@@ -256,5 +256,55 @@ teamId: teamId
     passwordRepeat: "222222"   
 }]
 ```
+
+### Response
+
+``` json:raw
+{ 
+    success: true or false,
+    error: {
+        message: "null point exception"
+    },
+    data: {}
+}
+```
+
 ## PUT /users/{userId}
 
+## POST /users/signin
+
+### Request
+
+``` json:raw
+{
+    email: "my@email.com",
+    password: "password"
+}
+```
+
+### Response
+```json:raw
+{ 
+    success: true or false,
+    error: {
+        message: "no such user"
+    },
+    data: {}
+}
+```
+
+## DELETE /users/signout
+
+### Request
+
+### Response
+
+```json:raw
+{ 
+    success: true or false,
+    error: {
+        message: "no such user"
+    },
+    data: {}
+}
+```
