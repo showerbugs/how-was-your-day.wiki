@@ -1,10 +1,9 @@
 ## GET /teams/{teamId}
 
-### RequestParameter
-* none
-
+### Request
 
 ### Response
+
 ```json:raw
 { 
     success: true,
@@ -12,8 +11,7 @@
         team: {
             id: 33441123231,
             name: "shower bugs",
-            description: "For developer" ,
-            thumnailImageUrl: "https://avatars1.githubusercontent.com/u/23075082?v=3&s=200",
+            description: "For developer",
             userIds: [1,2,3],
             ownerId: 1,
             createdAt: "2017-01-01 HH:mm:ss",
@@ -31,17 +29,19 @@
 ```
 
 ## POST /teams
+
 ### Request
+
 ```
 [{
     name: "shower bugs",
-    description: "For developer" ,
-    thumnailImageUrl: "https://avatars1.githubusercontent.com/u/23075082?v=3&s=200",
+    description: "For developer",
     userEmails: [vnthf1@naver.com, nyagg@naver.com, qudot@gmail.com]
 }]
 ```
 
 ### Response
+
 ```json:raw
 { 
     success: true or false,
@@ -54,15 +54,18 @@
 ```
 
 ## PUT /teams/{teamId}
+
 ### Request
+
 ```
 {
     name: "shower bugs",
-    description: "For developer" ,
-    thumnailImageUrl: "https://avatars1.githubusercontent.com/u/23075082?v=3&s=200"
+    description: "For developer"
 }
 ```
+
 ### Response
+
 ```json:raw
 { 
     success: true or false,
@@ -76,10 +79,10 @@
 
 ## DELETE /teams/{teamId}
 
-
 ## GET /teams/{teamId}/stories/{storyId}
 
-### RequestParameter
+### Request
+
 ```
 pageSize: 20,
 page: 2,
@@ -88,7 +91,9 @@ startedAt: "2017-01-01 HH:mm:ss",
 endedAt: "2017-01-02 HH:mm:ss",
 hasStatisticCount: true 
 ```
+
 ### Response
+
 ```json:raw
 { 
     success: true,
@@ -116,13 +121,17 @@ hasStatisticCount: true
 ## POST /teams/{teamId}/stories
 
 ### Request
+
 ```
 [{
     content: "오늘 하루는 정말 즐거운 협업이었습니다. TDD의 위대함을 느낄 수 있었죠"
 }]
 ```
+
 ### Response
+
 ```json:raw
+
 { 
     success: true or false,
     error: {
@@ -135,10 +144,10 @@ hasStatisticCount: true
 
 ## PUT /teams/{teamId}/stories/{storyId}
 
-
 ## DELETE /teams/{teamId}/stories/{storyId}
 
 # TEAMUSERS
+
 ## GET /team/{teamId}/users
 
 ```json:raw
@@ -171,13 +180,17 @@ hasStatisticCount: true
 ```
 
 ## POST /team/{teamId}/users
+
 ### Request
+
 ```
 [{
     userEmails: wefwe@wef.wef
 }]
 ```
+
 ### Response
+
 ```json:raw
 { 
     success: true or false,
@@ -190,13 +203,17 @@ hasStatisticCount: true
 ```
 
 ## PUT /team/{teamId}/users/{userId}
+
 ### Request
+
 ```
 [{
     userEmails: wefwe@wef.wef
 }]
 ```
+
 ### Response
+
 ```json:raw
 { 
     success: true or false,
@@ -210,12 +227,17 @@ hasStatisticCount: true
 # USERS
 
 ## GET /users/{userId}
-### RequestParameter
+
+### Request
+
 userId: long or 'me'
+
 ```
 teamId: teamId
 ```
+
 ### Response
+
 ```json:raw
 { 
     success: true,
@@ -246,6 +268,7 @@ teamId: teamId
 ```
 
 ## POST /users/
+
 ### Request
 
 ```
@@ -283,6 +306,7 @@ teamId: teamId
 ```
 
 ### Response
+
 ```json:raw
 { 
     success: true or false,
