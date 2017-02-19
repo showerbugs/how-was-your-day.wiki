@@ -251,6 +251,7 @@ teamId: teamId
 ```
 [{
     email: "213123@213.123",
+    name: "이름이름"
     password: "222222",
     passwordRepeat: "222222"   
 }]
