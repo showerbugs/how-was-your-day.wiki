@@ -60,6 +60,13 @@ PostgreSQL의 데몬을 실행시키려면 다음과 같이 입력한다. (OS X 
 postgres -D /usr/local/var/postgres
 ```
 
+`howwasyourday`에 쓰이는 postgres databse를 생성한다. 여기서는 *howwasyourday* 와 *howwasyourday_test* 를 생성한다.(기본값)
+
+```sh
+createdb howwasyourday
+createdb howwasyourday_test
+```
+
 # Frontend
 
 ## nvm 설치
