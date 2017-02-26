@@ -81,7 +81,7 @@ export NVM_DIR="$HOME/.nvm"
 
 설치 후
 ```
-nvm install (자동으로 노드 최신 안정화 버전 설치 current: 6.9.1)
+npm install (자동으로 노드 최신 안정화 버전 설치 current: 6.9.1)
 ```
 
 ## 개발환경 세팅
